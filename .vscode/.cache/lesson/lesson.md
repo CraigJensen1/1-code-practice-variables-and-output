@@ -14,12 +14,6 @@ Write your first C# program that stores information in variables and prints it c
 
 Declaring variables, assigning values, string and int types, joining strings, and printing with Console.WriteLine().
 
-## Student steps (walk the student through these; they are not on the Canvas page)
-
-- Print your name and age, each with a label.
-- Join your first and last name into one line and print it.
-- Push your code and submit your repository link with a short note on anything that was hard.
-
 ## Instructions (step by step)
 
 Goal: practice declaring and assigning variables and printing them with Console.WriteLine().
